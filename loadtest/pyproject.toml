@@ -5,7 +5,7 @@ description = "Switchyard: load scenarios (Locust) and the driver that produces 
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "httpx==0.28.1",
-    "locust==2.47.0",
+    "locust==2.49.0",
 ]
 
 [tool.uv]
